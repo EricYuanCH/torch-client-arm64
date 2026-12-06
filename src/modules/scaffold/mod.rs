@@ -587,6 +587,7 @@ fn decide(bot: &Client, shared: &SharedMutex, run: &mut Run, snap: &Snap) -> Out
             }
             telly_bridge(&ctx, run, use_held)
         }
+        ScaffoldMode::Blatant => Out::idle(),
     };
     with_tower(out)
 }
